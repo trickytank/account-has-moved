@@ -1,2 +1,2 @@
-# account-has-moved
-This account has moved to @ricktankard
+This account has moved to [@ricktankard](https://github.com/ricktankard/).
+
